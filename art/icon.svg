@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#1d2a5c"/>
+      <stop offset="1" stop-color="#070a16"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#9fb8ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#9fb8ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="body" cx="0.38" cy="0.32" r="0.75">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.6" stop-color="#ece8de"/>
+      <stop offset="1" stop-color="#bdb7aa"/>
+    </radialGradient>
+    <radialGradient id="cap" cx="0.4" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d9d4c8"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff5a3c" stop-opacity="0.95"/>
+      <stop offset="0.35" stop-color="#ff3b2e" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#ff3b2e" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="tile"><rect x="16" y="16" width="480" height="480" rx="108"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#tile)">
+    <rect x="16" y="16" width="480" height="480" fill="url(#bg)"/>
+    <circle cx="120" cy="110" r="150" fill="url(#moon)"/>
+    <!-- detector -->
+    <ellipse cx="232" cy="318" rx="176" ry="168" fill="#04060d" opacity="0.55"/>
+    <circle cx="222" cy="296" r="164" fill="url(#body)"/>
+    <circle cx="222" cy="296" r="132" fill="none" stroke="#cfc9bc" stroke-width="5"/>
+    <g stroke="#b2ab9c" stroke-width="9" stroke-linecap="round">
+      <path d="M308.0 296.0 L336.0 296.0"/><path d="M305.1 318.3 L332.1 325.5"/><path d="M296.5 339.0 L320.7 353.0"/><path d="M282.8 356.8 L302.6 376.6"/><path d="M265.0 370.5 L279.0 394.7"/><path d="M244.3 379.1 L251.5 406.1"/><path d="M222.0 382.0 L222.0 410.0"/><path d="M199.7 379.1 L192.5 406.1"/><path d="M179.0 370.5 L165.0 394.7"/><path d="M161.2 356.8 L141.4 376.6"/><path d="M147.5 339.0 L123.3 353.0"/><path d="M138.9 318.3 L111.9 325.5"/><path d="M136.0 296.0 L108.0 296.0"/><path d="M138.9 273.7 L111.9 266.5"/><path d="M147.5 253.0 L123.3 239.0"/><path d="M161.2 235.2 L141.4 215.4"/><path d="M179.0 221.5 L165.0 197.3"/><path d="M199.7 212.9 L192.5 185.9"/><path d="M222.0 210.0 L222.0 182.0"/><path d="M244.3 212.9 L251.5 185.9"/><path d="M265.0 221.5 L279.0 197.3"/><path d="M282.8 235.2 L302.6 215.4"/><path d="M296.5 253.0 L320.7 239.0"/><path d="M305.1 273.7 L332.1 266.5"/>
+    </g>
+    <circle cx="222" cy="296" r="66" fill="url(#cap)" stroke="#cbc5b8" stroke-width="5"/>
+    <!-- LED and its glow -->
+    <circle cx="302" cy="214" r="78" fill="url(#glow)"/>
+    <circle cx="302" cy="214" r="17" fill="#ff3b2e"/>
+    <circle cx="297" cy="209" r="6" fill="#ffd0c4"/>
+    <!-- the chirp -->
+    <g fill="none" stroke="#ff4b3e" stroke-linecap="round">
+      <path d="M352 150 A 72 72 0 0 1 368 236" stroke-width="20"/>
+      <path d="M382 112 A 120 120 0 0 1 412 250" stroke-width="18" opacity="0.8"/>
+      <path d="M413 74 A 168 168 0 0 1 456 262" stroke-width="16" opacity="0.55"/>
+    </g>
+  </g>
+</svg>
