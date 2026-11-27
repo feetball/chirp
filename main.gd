@@ -944,7 +944,7 @@ func do_chirp(src: int) -> void:
 		mark(int(m[0]) - 2, m[1], wpos(H.spots[me].x, H.spots[me].y, 1.2))
 		focus_on(wpos(H.spots[me].x, H.spots[me].y, 1.0), 1.3, 0.35)
 	if not sim:
-		sfx.play("chirp", wpos(p.x, p.y, DET_Y), -8.0 if thrown else -4.0, 0.9 if thrown else 1.0)
+		sfx.play("chirp", wpos(p.x, p.y, DET_Y), -9.0 if thrown else -4.0)
 	hear(src, (THROW_LOUD if thrown else 1.0) * float(mods.get("loud", 1.0)))
 	pet_hears(src, false)
 	if phase == "play" and battery <= 0:

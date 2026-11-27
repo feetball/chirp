@@ -101,7 +101,8 @@ func play(sound: String, pos: Vector3, vol_db: float = -8.0, pitch: float = 1.0,
 	if rec.has(sound):
 		p.stream = rec[sound].pick_random()
 		vol_db += rec_gain[sound]
-		pitch *= randf_range(0.95, 1.05)
+		if sound != "chirp" and sound != "beep":   # a real detector sounds exactly the same every time
+			pitch *= randf_range(0.95, 1.05)
 	else:
 		p.stream = streams[sound]
 	p.position = pos
