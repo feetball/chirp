@@ -3,3 +3,4 @@
 /build/
 *.exe
 *.pck
+!docs/index.pck
