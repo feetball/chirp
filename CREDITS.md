@@ -4,7 +4,7 @@ Chirp uses these sound recordings from [Freesound](https://freesound.org). All a
 
 | Used as | Recording | By |
 |---|---|---|
-| chirp | [Smoke Detector Chirp 1](https://freesound.org/s/819808/) | Bloofrzo |
+| chirp | [smoke alarm](https://freesound.org/s/666761/) | opalmirage |
 | alarm | [Smoke Detector Alarm](https://freesound.org/s/882929/) | Qvantor |
 | steps | [Footsteps indoors wood floor.wav](https://freesound.org/s/505832/) | jedg |
 | creak | [Creaking Wooden Floor [9]](https://freesound.org/s/646695/) | SoundDesignForYou |
