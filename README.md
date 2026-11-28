@@ -1,5 +1,7 @@
 # Chirp (Godot)
 
+**[Get Chirp on itch.io for $1](https://feetballz.itch.io/chirp)**
+
 You are a smoke detector with a dying battery. Chirp at 3 a.m. without getting found.
 
 ## Get it
