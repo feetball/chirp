@@ -2,11 +2,11 @@
 
 You are a smoke detector with a dying battery. Chirp at 3 a.m. without getting found.
 
-## Play in your browser
+## Get it
 
-https://feetball.github.io/chirp/
+Chirp is on itch.io for $1: https://feetball.itch.io/chirp
 
-The web version is the same game, exported from this project into `docs/`. Browsers use Godot's simpler Compatibility renderer, so it has no global illumination or light haze; the desktop build looks better. The first load is about 40 MB.
+https://feetball.github.io/chirp/ redirects there. The page in `docs/` is that redirect, not the game.
 
 ## Run
 
@@ -41,7 +41,7 @@ Recorded sounds are CC0 recordings from Freesound, listed in `CREDITS.md`. If a 
 - `houses.gd`: the three floor plans, detector spots and furniture lists.
 - `models.gd`: furniture, homeowner and pet models, built in code.
 - `sfx.gd`: sound: recorded files from `sounds/`, with synthesised fallbacks.
-- `docs/`: the web export served by GitHub Pages (rebuild with `godot --headless --export-release "Web" docs/index.html`).
+- `docs/`: the GitHub Pages redirect to itch.io. A web export (`--export-release "Web"`) now goes to `../build/web/` instead.
 
 ## Test hooks
 
