@@ -4,7 +4,7 @@ You are a smoke detector with a dying battery. Chirp at 3 a.m. without getting f
 
 ## Get it
 
-Chirp is on itch.io for $1: https://feetball.itch.io/chirp
+Chirp is on itch.io for $1: https://feetballz.itch.io/chirp
 
 https://feetball.github.io/chirp/ redirects there. The page in `docs/` is that redirect, not the game.
 
